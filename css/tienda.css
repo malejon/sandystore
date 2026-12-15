@@ -298,6 +298,15 @@ footer {
   font-size: 0.85rem;
 }
 
+footer p { margin: 0; }
+
+.credito { margin-top: 0.35rem; }
+
+.credito a {
+  color: var(--ink);
+  font-weight: 600;
+}
+
 dialog {
   border: 0;
   padding: 0;
