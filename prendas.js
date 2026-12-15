@@ -19,6 +19,19 @@ window.TIENDA = {
 
 window.PRENDAS = [];
 
+/* ========== Falda prensada ========== */
+PRENDAS.push({
+  id: "falda-prensada",
+  nombre: "Falda prensada",
+  para: "mujer",
+  tipo: "Falda",
+  talla: "10",
+  precio: 20000,
+  marca: "",
+  foto: "fotos/falda-prensada.jpg",
+  nota: "Denim. Puede ser 8 también.",
+});
+
 /* ========== Crop top ========== */
 PRENDAS.push({
   id: "crop-top",
