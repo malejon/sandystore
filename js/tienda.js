@@ -12,7 +12,7 @@
   const TONOS = ["#e7dcc8", "#efe4d4", "#e3d3c4", "#eadfd0", "#e8d5c8", "#e5d8c6"];
 
   const tienda = Object.assign(
-    { whatsapp: "", moneda: "COP", ejemplos: false },
+    { whatsapp: "", ciudad: "", moneda: "COP", ejemplos: false },
     window.TIENDA || {}
   );
   const dialog = document.querySelector("#ficha");
@@ -141,8 +141,12 @@
     return `<li><a class="card" href="#${esc(p.id)}">${fotoHTML(p, true)}<div class="info"><h2>${esc(p.nombre)}</h2>${sub ? `<p class="sub">${esc(sub)}</p>` : ""}<p class="precio">${esc(textoPrecio(p))}</p></div></a></li>`;
   }
 
+  function numeroWhatsapp() {
+    return String(tienda.whatsapp || "").replace(/\D/g, "");
+  }
+
   function whatsapp(p) {
-    const n = String(tienda.whatsapp || "").replace(/\D/g, "");
+    const n = numeroWhatsapp();
     if (n.length < 10) return "";
     const extra = [p.tipo, p.talla ? "talla " + p.talla : ""].filter(Boolean).join(", ");
     const texto = `Hola, me interesa: ${p.nombre}${extra ? " (" + extra + ")" : ""}. ¿Sigue disponible?`;
@@ -250,6 +254,18 @@
 
   function cerrar() {
     if (dialog.open) dialog.close();
+  }
+
+  const lugar = document.querySelector("#lugar");
+  if (lugar && tienda.ciudad) lugar.textContent = tienda.ciudad + " · ropa usada en buen estado";
+  const pie = document.querySelector("#pie");
+  if (pie) pie.textContent = "Sandy's Finds" + (tienda.ciudad ? " · " + tienda.ciudad : "");
+  const boton = document.querySelector("#whatsapp");
+  const n = numeroWhatsapp();
+  if (boton && n.length >= 10) {
+    const donde = tienda.ciudad ? " en " + tienda.ciudad : "";
+    boton.href = "https://wa.me/" + n + "?text=" + encodeURIComponent("Hola, vi Sandy's Finds" + donde + ". Quiero preguntar por una prenda.");
+    boton.hidden = false;
   }
 
   if (tienda.ejemplos && !archivoRoto) {
