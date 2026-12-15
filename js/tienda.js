@@ -257,7 +257,7 @@
   }
 
   const lugar = document.querySelector("#lugar");
-  if (lugar && tienda.ciudad) lugar.textContent = tienda.ciudad + " · ropa usada en buen estado";
+  if (lugar && tienda.ciudad) lugar.textContent = tienda.ciudad;
   const pie = document.querySelector("#pie");
   if (pie) pie.textContent = "Sandy's Finds" + (tienda.ciudad ? " · " + tienda.ciudad : "");
   const boton = document.querySelector("#whatsapp");
