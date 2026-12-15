@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3ecdf">
+  <meta name="color-scheme" content="light">
+  <title>Sandystore · ropa usada en buen estado</title>
+  <meta name="description" content="Catálogo de ropa usada de mujer y de hombre, en buen estado. Cada prenda está una sola vez.">
+  <meta property="og:title" content="Sandystore">
+  <meta property="og:description" content="Ropa usada de mujer y de hombre, en buen estado.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es">
+  <meta property="og:url" content="https://malejon.github.io/sandystore/">
+  <link rel="canonical" href="https://malejon.github.io/sandystore/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tienda.css">
+</head>
+<body>
+  <a class="saltar" href="#grid">Saltar al catálogo</a>
+  <div class="wrap">
+    <header class="mast">
+      <p class="kicker">Ropa usada · buen estado</p>
+      <h1>Sandystore</h1>
+      <p class="lede">De mujer y de hombre. Cada pieza está una sola vez: cuando se vende, sale de aquí.</p>
+    </header>
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Para quién">
+        <button type="button" data-para="todas" aria-pressed="true">Todas</button>
+        <button type="button" data-para="mujer" aria-pressed="false">Mujer</button>
+        <button type="button" data-para="hombre" aria-pressed="false">Hombre</button>
+      </div>
+      <input class="q" id="q" type="search" placeholder="Buscar" aria-label="Buscar prenda, marca o talla" enterkeyhint="search">
+      <select id="talla" aria-label="Filtrar por talla"></select>
+      <p class="cuenta" id="cuenta" aria-live="polite"></p>
+    </div>
+    <p class="aviso" id="aviso" hidden></p>
+    <main>
+      <noscript><p class="aviso">Para ver las prendas, activa JavaScript.</p></noscript>
+      <ul class="grid" id="grid"></ul>
+    </main>
+    <footer>Sandystore · ropa usada en buen estado</footer>
+  </div>
+  <dialog id="ficha" aria-labelledby="ficha-titulo"></dialog>
+  <script src="prendas.js"></script>
+  <script src="js/tienda.js"></script>
+</body>
+</html>
