@@ -19,6 +19,227 @@ window.TIENDA = {
 
 window.PRENDAS = [];
 
+/* ========== Camiseta Adidas amarilla ========== */
+PRENDAS.push({
+  id: "camiseta-adidas-amarilla",
+  nombre: "Camiseta deportiva Adidas",
+  para: "hombre",
+  tipo: "Camiseta",
+  talla: "2XL",
+  precio: 5000,
+  marca: "Adidas",
+  foto: "fotos/camiseta-adidas-amarilla.jpg",
+  nota: "Deportiva. Solo una puesta. No es original.",
+});
+
+/* ========== Camiseta tiburón Pigmento ========== */
+PRENDAS.push({
+  id: "camiseta-tiburon-pigmento",
+  nombre: "Camiseta tiburón",
+  para: "hombre",
+  tipo: "Camiseta",
+  talla: "XS",
+  precio: 5000,
+  marca: "Pigmento",
+  foto: "fotos/camiseta-tiburon-pigmento.jpg",
+  nota: "Oversize.",
+});
+
+/* ========== Polo Seven Seven ========== */
+PRENDAS.push({
+  id: "polo-seven-seven",
+  nombre: "Polo Seven Seven",
+  para: "hombre",
+  tipo: "Polo",
+  talla: "S",
+  precio: 8000,
+  marca: "Seven Seven",
+  foto: "fotos/polo-seven-seven.jpg",
+  nota: "",
+});
+
+/* ========== Camiseta Root + Co ========== */
+PRENDAS.push({
+  id: "camiseta-roott-co",
+  nombre: "Camiseta Root + Co",
+  para: "hombre",
+  tipo: "Camiseta",
+  talla: "S",
+  precio: 12000,
+  marca: "Root + Co",
+  foto: "fotos/camiseta-roott-co.jpg",
+  nota: "Estampado 1996. Detalle en cuello.",
+});
+
+/* ========== Camiseta Basement ========== */
+PRENDAS.push({
+  id: "camiseta-basement-bolsillo",
+  nombre: "Camiseta con bolsillo",
+  para: "hombre",
+  tipo: "Camiseta",
+  talla: "S",
+  precio: 5000,
+  marca: "Basement",
+  foto: "fotos/camiseta-basement-bolsillo.jpg",
+  nota: "Bolsillo con estampado.",
+});
+
+/* ========== Camiseta verde Pigmento ========== */
+PRENDAS.push({
+  id: "camiseta-verde-pigmento",
+  nombre: "Camiseta verde",
+  para: "hombre",
+  tipo: "Camiseta",
+  talla: "S",
+  precio: 5000,
+  marca: "Pigmento",
+  foto: "fotos/camiseta-verde-pigmento.jpg",
+  nota: "Logo bordado.",
+});
+
+/* ========== Camisa puntos Pigmento ========== */
+PRENDAS.push({
+  id: "camisa-puntos-pigmento",
+  nombre: "Camisa de puntos",
+  para: "hombre",
+  tipo: "Camisa",
+  talla: "M",
+  precio: 13000,
+  marca: "Pigmento",
+  foto: "fotos/camisa-puntos-pigmento.jpg",
+  nota: "Manga corta. Detalle a rayas en cuello y bolsillo.",
+});
+
+/* ========== Camisa Blue Inc ========== */
+PRENDAS.push({
+  id: "camisa-blue-inc",
+  nombre: "Camisa estampada",
+  para: "hombre",
+  tipo: "Camisa",
+  talla: "M",
+  precio: 13000,
+  marca: "Blue Inc",
+  foto: "fotos/camisa-blue-inc.jpg",
+  nota: "Manga corta. Estampado de hojas.",
+});
+
+/* ========== Camisa Arturo Calle ========== */
+PRENDAS.push({
+  id: "camisa-arturo-calle",
+  nombre: "Camisa Arturo Calle",
+  para: "hombre",
+  tipo: "Camisa",
+  talla: "M",
+  precio: 18000,
+  marca: "Arturo Calle",
+  foto: "fotos/camisa-arturo-calle.jpg",
+  nota: "Manga corta.",
+});
+
+/* ========== Camisa Kosta Azul ========== */
+PRENDAS.push({
+  id: "camisa-kosta-azul",
+  nombre: "Camisa azul",
+  para: "hombre",
+  tipo: "Camisa",
+  talla: "M",
+  precio: 15000,
+  marca: "Kosta Azul",
+  foto: "fotos/camisa-kosta-azul.jpg",
+  nota: "Manga corta. Dos bolsillos.",
+});
+
+/* ========== Bermuda Victor ========== */
+PRENDAS.push({
+  id: "bermuda-victor",
+  nombre: "Bermuda Victor",
+  para: "hombre",
+  tipo: "Bermuda",
+  talla: "34",
+  precio: 18000,
+  marca: "Victor",
+  foto: "fotos/bermuda-victor.jpg",
+  nota: "USA (~32 COL). Nueva, sin uso.",
+});
+
+/* ========== Bermuda Totto ========== */
+PRENDAS.push({
+  id: "bermuda-totto",
+  nombre: "Bermuda Totto",
+  para: "hombre",
+  tipo: "Bermuda",
+  talla: "S",
+  precio: 5000,
+  marca: "Totto",
+  foto: "fotos/bermuda-totto.jpg",
+  nota: "Cargo. Cintura con resorte.",
+});
+
+/* ========== Bermuda Koaj ========== */
+PRENDAS.push({
+  id: "bermuda-koaj",
+  nombre: "Bermuda Koaj",
+  para: "hombre",
+  tipo: "Bermuda",
+  talla: "30",
+  precio: 8000,
+  marca: "Koaj",
+  foto: "fotos/bermuda-koaj.jpg",
+  nota: "",
+});
+
+/* ========== Pantalón Arrow ========== */
+PRENDAS.push({
+  id: "pantalon-arrow",
+  nombre: "Pantalón Arrow",
+  para: "hombre",
+  tipo: "Pantalón",
+  talla: "32",
+  precio: 20000,
+  marca: "Arrow",
+  foto: "fotos/pantalon-arrow.jpg",
+  nota: "",
+});
+
+/* ========== Jogger Seven Seen ========== */
+PRENDAS.push({
+  id: "jogger-seven-seen",
+  nombre: "Jogger cargo",
+  para: "hombre",
+  tipo: "Pantalón",
+  talla: "M",
+  precio: 12000,
+  marca: "Seven Seen",
+  foto: "fotos/jogger-seven-seen.jpg",
+  nota: "Cintura con resorte.",
+});
+
+/* ========== Bermuda cargo Pigmento ========== */
+PRENDAS.push({
+  id: "bermuda-cargo-pigmento",
+  nombre: "Bermuda cargo",
+  para: "hombre",
+  tipo: "Bermuda",
+  talla: "32",
+  precio: 8000,
+  marca: "Pigmento",
+  foto: "fotos/bermuda-cargo-pigmento.jpg",
+  nota: "Cintura con resorte.",
+});
+
+/* ========== Pantalón formal prenses ========== */
+PRENDAS.push({
+  id: "pantalon-formal-prenses",
+  nombre: "Pantalón formal",
+  para: "hombre",
+  tipo: "Pantalón",
+  talla: "32",
+  precio: 12000,
+  marca: "",
+  foto: "fotos/pantalon-formal-prenses.jpg",
+  nota: "Con prenses.",
+});
+
 /* ========== Falda prensada ========== */
 PRENDAS.push({
   id: "falda-prensada",
