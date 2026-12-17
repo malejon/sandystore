@@ -243,6 +243,7 @@ PRENDAS.push({
 /* ========== Falda prensada ========== */
 PRENDAS.push({
   id: "falda-prensada",
+  vendido: true,
   nombre: "Falda prensada",
   para: "mujer",
   tipo: "Falda",
@@ -503,6 +504,7 @@ PRENDAS.push({
 /* ========== Falda cargo ========== */
 PRENDAS.push({
   id: "falda-cargo",
+  vendido: true,
   nombre: "Falda cargo",
   para: "mujer",
   tipo: "Falda",
@@ -516,6 +518,7 @@ PRENDAS.push({
 /* ========== Falda denim ========== */
 PRENDAS.push({
   id: "falda-denim",
+  vendido: true,
   nombre: "Falda denim",
   para: "mujer",
   tipo: "Falda",

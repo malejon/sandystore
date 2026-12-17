@@ -178,6 +178,23 @@ main { padding-top: 1rem; }
   overflow: hidden;
 }
 
+.cinta-vendido {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  pointer-events: none;
+}
+
+.card.vendido {
+  cursor: default;
+}
+
+.card.vendido .photo > img:not(.cinta-vendido) { filter: grayscale(0.72); opacity: 0.72; }
+.card.vendido .info { color: #716c65; opacity: 0.76; }
+
 .photo.sin-foto { aspect-ratio: 4 / 5; background: var(--tono, var(--paper-2)); }
 
 .photo img {
@@ -430,6 +447,7 @@ dialog::backdrop { background: rgba(34, 28, 22, 0.48); }
     transform: translateY(-3px);
     box-shadow: 0 14px 30px rgba(60, 40, 20, 0.1);
   }
+  .card.vendido:hover { transform: none; box-shadow: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -84,6 +84,7 @@
       marca: String(cruda.marca || "").trim(),
       foto: String(cruda.foto || "").trim(),
       nota: String(cruda.nota || "").trim(),
+      vendido: cruda.vendido === true,
     };
   }
 
@@ -133,12 +134,16 @@
       ? `<img alt="" src="${esc(src)}" decoding="async" loading="${lazy ? "lazy" : "eager"}" onerror="this.remove(); this.parentElement.classList.add('sin-foto')">`
       : "";
     const chip = p.talla ? `<span class="chip">${esc(p.talla)}</span>` : "";
-    return `<div class="photo${src ? "" : " sin-foto"}" style="--tono:${tono(p.id)}">${img}<div class="ph" aria-hidden="true"><span class="letra">${esc(inicial(p.nombre))}</span><span class="tipo-ph">${esc(p.tipo || "Ropa")}</span></div>${chip}</div>`;
+    const cinta = p.vendido ? '<img class="cinta-vendido" src="fotos/cinta-vendido.png" alt="Vendido">' : "";
+    return `<div class="photo${src ? "" : " sin-foto"}" style="--tono:${tono(p.id)}">${img}<div class="ph" aria-hidden="true"><span class="letra">${esc(inicial(p.nombre))}</span><span class="tipo-ph">${esc(p.tipo || "Ropa")}</span></div>${chip}${cinta}</div>`;
   }
 
   function tarjeta(p) {
     const sub = [etiquetaPara(p.para), p.tipo, p.marca].filter(Boolean).join(" · ");
-    return `<li><a class="card" href="#${esc(p.id)}">${fotoHTML(p, true)}<div class="info"><h2>${esc(p.nombre)}</h2>${sub ? `<p class="sub">${esc(sub)}</p>` : ""}<p class="precio">${esc(textoPrecio(p))}</p></div></a></li>`;
+    const card = `class="card${p.vendido ? " vendido" : ""}"`;
+    const inicio = p.vendido ? `<div ${card} aria-disabled="true">` : `<a ${card} href="#${esc(p.id)}">`;
+    const fin = p.vendido ? "</div>" : "</a>";
+    return `<li>${inicio}${fotoHTML(p, true)}<div class="info"><h2>${esc(p.nombre)}</h2>${sub ? `<p class="sub">${esc(sub)}</p>` : ""}<p class="precio">${esc(textoPrecio(p))}</p></div>${fin}</li>`;
   }
 
   function numeroWhatsapp() {
